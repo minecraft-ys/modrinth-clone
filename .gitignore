@@ -7,6 +7,9 @@ tmp
 
 # dependencies
 node_modules
+.corepack
+.pnpm-store
+.tools
 
 # IDEs and editors
 .project
